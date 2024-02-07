@@ -8,7 +8,7 @@
 ## Patch Note:
 ***
 * 06/02/2024: ajout du site sur la plateforme github et donc début des accès par tous le monde.
-
+* 07/02/2024: Correction grammatical de la page web
 
 ***
 
